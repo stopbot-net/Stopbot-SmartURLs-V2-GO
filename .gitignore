@@ -1,0 +1,6 @@
+.env
+.gocache/
+.runtime/
+smarturls
+smarturls.exe
+*.log
