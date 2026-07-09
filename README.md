@@ -19,7 +19,7 @@ redirecting the visitor.
 
 ## Requirements
 
-- Go 1.22 or later as the minimum supported version
+- Go 1.26.5 or later as the minimum supported version 
 - A STOPBOT API key
 - A SmartURLs `keyname` created from the STOPBOT panel
 
@@ -32,7 +32,7 @@ official Go download page:
 https://go.dev/dl/
 ```
 
-This project can build with Go 1.22 or later, but the safest choice is to use
+This project can build with Go 1.26.5 or later, but the safest choice is to use
 the newest stable Go release available at the time you build it. Go patch
 releases often include security fixes and bug fixes, including fixes for the
 standard library packages used by web applications.
